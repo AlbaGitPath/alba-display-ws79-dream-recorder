@@ -1,3 +1,43 @@
+<a id="alba-index"></a>
+
+<p align="center">✧　 ·　 ˚　　☾　　⋆　　🌙　　⋆　　☽　　˚　 ·　 ✧</p>
+
+<p align="center"><sub>ALBA　 /　 🌙  МАСТЕРСКАЯ ЭКРАНОВ　 /　 ТОМ 15</sub></p>
+
+<h1 align="center">Dream Recorder · сонник</h1>
+
+<p align="center"><i>Устройство для записи снов</i></p>
+
+> 💌 **На полях**  
+> Я бы оставила рядом с кроватью маленькую записку. «Нажать, пока ещё помнишь цвет неба». Утром такие детали исчезают первыми.
+
+### 🎀 Куда заглянуть
+
+| Лист | Закладка | Что здесь искать |
+| :---: | :--- | :--- |
+| 01 | **[About the physical device](#about-the-physical-device)** | Облик устройства |
+| 02 | **[Shopping list / Bill Of Materials](#shopping-list--bill-of-materials)** | Детали |
+| 03 | **[What it costs to dream](#what-it-costs-to-dream)** | Стоимость |
+| 04 | **[Installing & configuring the OS](#installing--configuring-the-os)** | Настройка системы |
+| 05 | **[Using the Dream Recorder](#using-the-dream-recorder)** | Как пользоваться |
+| 06 | **[Printing the enclosure](#printing-the-enclosure)** | Корпус |
+| 07 | **[Compatibility & customization](#compatibility--customization)** | Совместимость |
+
+<details>
+<summary><b>💡 Что примерить до сборки</b></summary>
+
+1. Проверь габариты корпуса и доступ к кнопкам.
+2. Раздели список деталей на имеющиеся и недостающие.
+3. Отметь, какие шаги выполняются на компьютере, а какие на Pi.
+
+</details>
+
+📎 **Оригинал**　[↗ modem-works/dream-recorder](https://github.com/modem-works/dream-recorder)　 ·　 Ниже сохранено руководство авторов.[^alba-notes]
+
+---
+
+<a id="alba-original"></a>
+
 # Dream Recorder
 <a href="./docs/images/logo.jpg"><img src="./docs/images/logo.jpg" width="100%" /></a>
 
@@ -32,6 +72,9 @@ In order to generate dreams, this application uses OpenAI and LumaLabs' APIs. Th
 <br />
 
 ---
+
+
+<p align="right"><sub>✦　02　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
 
 ## Getting your Dream Recorder set up
 
@@ -184,6 +227,9 @@ You now need to find the IP address that your local network has assigned to the 
 
 > <br />*You should be good to go with your Dream Recorder now! Everything below is mostly for those that want to take things further to start tinkering and contributing*<br /><br />
 
+
+<p align="right"><sub>✦　04　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
+
 ## Configuring the Dream Recorder (optional)
 To change the default settings for the Dream Recorder, you can use the command line configuration tool:
 
@@ -254,6 +300,9 @@ G-code was sliced for a 0.4 mm nozzle with standard PLA settings at 0.2 mm layer
 
 ---
 
+
+<p align="right"><sub>✦　06　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
+
 ## Taking things further
 
 ### To get the Dream Recorder up and running on your local machine (for developers & contributors)
@@ -315,6 +364,9 @@ You can access the dream management page from your computer by going to http://d
    |--|--|
 </details>
 
+
+<p align="right"><sub>✦　08　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
+
 ## Troubleshooting
 - **Logs:**
   - App logs: `docker compose logs -f`
@@ -362,6 +414,9 @@ For example:
 
 You can extend `dreamctl` to add more commands as needed.
 
+
+<p align="right"><sub>✦　10　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
+
 ## Wishlist / Roadmap / Todos
 If you would like to contribute to the project, here are some areas we would love help / contribution towards:
 - Improving on the shopping list:
@@ -378,5 +433,19 @@ Open an issue or contact the lead maintainer for help:
 <img src="https://github.com/markhinch.png" width="80px;"/><br /><a href="https://github.com/markhinch">@markhinch</a>
 
 
+
+<p align="right"><sub>✦　12　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
+
 ## License
 Dream Recorder is licensed under the MIT License. This means you are free to use, modify, and distribute the software, subject to the terms and conditions of the MIT License. For more details, please see the [LICENSE.md](./LICENSE.md) file in the project repository.
+
+
+---
+
+<p align="center">✧　 ·　 ˚　　☾　　⋆　　🌙　　⋆　　☽　　˚　 ·　 ✧</p>
+
+<p align="center"><sub>АЛЬБА　 ·　 Dream Recorder · сонник　 ·　 КОНЕЦ ЗАПИСИ</sub></p>
+
+[📖 Оглавление](#alba-index)　 ·　 [↑ Начало руководства](#alba-original)　 ·　 [↗ modem-works/dream-recorder](https://github.com/modem-works/dream-recorder)
+
+[^alba-notes]: Русская страница с закладками подготовлена для этого форка. Код, лицензия и условия использования остаются у исходного проекта. Идея на полях — предложение для пробы.
